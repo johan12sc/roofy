@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roofy · Louer à Abidjan, simplement</title>
+  <meta name="description" content="Roofy : une IA trouve le logement qui vous correspond à Abidjan. Application mobile, site web et logiciel Windows pour les propriétaires.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a href="#" class="logo" aria-label="Roofy, accueil">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="16" width="10" height="11" rx="2.5" fill="var(--orange)"/></svg>
+    Roofy
+  </a>
+  <nav>
+    <a href="#applications">Les applications</a>
+    <a href="#demo">Comptes de démo</a>
+  </nav>
+  <a href="#applications" class="btn btn-small">Télécharger</a>
+</header>
+
+<main>
+  <!-- 1. Accroche -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">Location de logements à Abidjan</p>
+      <h1>Dites ce que vous cherchez.<br><span>Roofy s'en charge.</span></h1>
+      <p class="lead">Roofy comprend votre demande, comme à un ami, et classe les annonces qui vous correspondent.</p>
+      <div class="actions">
+        <a href="#applications" class="btn">Découvrir les applications</a>
+        <a href="#demo" class="btn btn-ghost">Comptes de démo</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <img class="hero-photo" src="images/abidjan.jpg" alt="">
+      <div class="phone hero-phone"><img src="images/mobile-chat.webp" alt=""></div>
+    </div>
+  </section>
+
+  <!-- 2. En 3 étapes -->
+  <section class="steps" aria-label="Comment ça marche">
+    <div class="step">
+      <span class="step-icon">
+        <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </span>
+      <h3>Écrivez comme vous parlez</h3>
+      <p>« 2 chambres à Cocody, 400 000 »</p>
+    </div>
+    <div class="step">
+      <span class="step-icon">
+        <svg viewBox="0 0 24 24"><path d="M4 18h4V11H4zM10 18h4V6h-4zM16 18h4v-9h-4z" fill="currentColor"/></svg>
+      </span>
+      <h3>L'IA classe les annonces</h3>
+      <p>Les plus adaptées en premier</p>
+    </div>
+    <div class="step">
+      <span class="step-icon">
+        <svg viewBox="0 0 24 24"><path d="M6.5 3.5 9 3l2 4.5-2 1.5a10 10 0 0 0 6 6l1.5-2 4.5 2-.5 2.5A2.5 2.5 0 0 1 18 20 15 15 0 0 1 4 6a2.5 2.5 0 0 1 2.5-2.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </span>
+      <h3>Contactez le propriétaire</h3>
+      <p>Un appui : appel ou WhatsApp</p>
+    </div>
+  </section>
+
+  <!-- 3. Les trois applications -->
+  <section id="applications" class="apps">
+    <div class="section-head">
+      <h2>Trois applications, un seul compte</h2>
+      <p>Choisissez celle qui vous correspond.</p>
+    </div>
+
+    <article class="app">
+      <div class="app-visual app-visual-phones">
+        <div class="phone"><img src="images/mobile-accueil.webp" alt="Accueil de l'application mobile Roofy"></div>
+        <div class="phone phone-offset"><img src="images/mobile-chat.webp" alt="Le chat Roofy propose des logements classés par l'IA"></div>
+      </div>
+      <div class="app-text">
+        <p class="tag">Application mobile · Android</p>
+        <h3>Pour trouver un logement</h3>
+        <ul>
+          <li>Recherche par chat avec l'IA</li>
+          <li>Photos, prix, quartier</li>
+          <li>Appel ou WhatsApp en un appui</li>
+        </ul>
+        <div class="download">
+          <a href="https://github.com/johan12sc/roofy/releases/latest/download/Roofy.apk" class="btn">Télécharger l'APK</a>
+          <img src="images/qr-apk.svg" alt="QR code de téléchargement de l'APK" class="qr">
+        </div>
+        <p class="note">Scannez avec le téléphone, puis autorisez « sources inconnues ».</p>
+      </div>
+    </article>
+
+    <article class="app app-reverse">
+      <div class="app-visual">
+        <div class="browser"><span class="dots"><i></i><i></i><i></i></span><img src="images/web-tableau.webp" alt="Tableau de bord web du propriétaire"></div>
+      </div>
+      <div class="app-text">
+        <p class="tag">Site web · tout navigateur</p>
+        <h3>Pour suivre ses annonces</h3>
+        <ul>
+          <li>Vues, favoris et contacts</li>
+          <li>Publier un bien avec photos</li>
+          <li>Ses biens sur la carte</li>
+        </ul>
+        <div class="download">
+          <a href="https://roofy-soutenance.vercel.app/connexion" class="btn">Ouvrir le site</a>
+        </div>
+        <p class="note">Rien à installer.</p>
+      </div>
+    </article>
+
+    <article class="app">
+      <div class="app-visual">
+        <div class="window"><span class="dots"><i></i><i></i><i></i></span><img src="images/desktop-mois.webp" alt="Roofy Gestion : les loyers du mois"></div>
+      </div>
+      <div class="app-text">
+        <p class="tag">Logiciel Windows · Roofy Gestion</p>
+        <h3>Pour gérer ses loyers</h3>
+        <ul>
+          <li>Qui a payé, qui est en retard</li>
+          <li>Reçus signés envoyés par WhatsApp</li>
+          <li>Rapports du mois et de l'année</li>
+        </ul>
+        <div class="download">
+          <a href="https://github.com/johan12sc/roofy/releases/latest/download/Roofy-Gestion-setup.exe" class="btn">Télécharger pour Windows</a>
+        </div>
+        <p class="note">Windows 10 ou 11 · 2 Mo. Si Windows avertit : « Informations complémentaires » puis « Exécuter quand même ».</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- 4. Comptes de démonstration -->
+  <section id="demo" class="demo">
+    <h2>Essayez avec un compte de démo</h2>
+    <p class="demo-code">Code pour tous : <strong>1234</strong></p>
+    <div class="demo-grid">
+      <div><span class="tag">Mobile · chercheur</span><strong>05 00 00 00 01</strong><span>Mariam Drissa</span></div>
+      <div><span class="tag">Site web · propriétaire</span><strong>07 00 00 00 02</strong><span>Niango Marcel</span></div>
+      <div><span class="tag">Windows · propriétaire</span><strong>07 00 00 00 01</strong><span>N'Golo Herman</span></div>
+    </div>
+    <p class="demo-note">Au premier accès, le serveur peut mettre une trentaine de secondes à se réveiller.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="logo logo-small">Roofy</span>
+  <p>Projet de fin de formation · Développeur Data IA · Simplon Côte d'Ivoire</p>
+  <a href="https://github.com/johan12sc/roofy/releases/latest">Tous les téléchargements</a>
+</footer>
+
+<script>
+  // Le serveur s'éteint quand personne ne l'utilise : on le réveille dès l'arrivée sur la vitrine.
+  fetch("https://johan12sc--roofy-api.us-east.modal.run/health").catch(function () {});
+</script>
+</body>
+</html>

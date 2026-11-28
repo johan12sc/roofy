@@ -1,0 +1,109 @@
+1
+00:00:00,690 --> 00:00:04,550
+Bonjour à tous, je vous présente
+mon projet Roofy. Roofy,
+
+2
+00:00:04,550 --> 00:00:07,910
+c'est une plateforme de
+location de logements à Abidjan.
+
+3
+00:00:08,130 --> 00:00:13,690
+Elle rapproche les propriétaires des
+chercheurs, qui seront les futurs locataires.
+
+4
+00:00:14,710 --> 00:00:20,670
+Donc ici, c'est le site vitrine de
+Roofy. Roofy possède trois modules.
+
+5
+00:00:21,390 --> 00:00:24,030
+Le premier module, c'est
+l'application mobile.
+
+6
+00:00:24,610 --> 00:00:30,450
+L'application mobile permet à
+un chercheur de trouver un bien.
+
+7
+00:00:30,450 --> 00:00:31,550
+L'IA, en arrière-plan,
+
+8
+00:00:31,550 --> 00:00:37,270
+propose différents biens à partir
+de la demande de l'utilisateur.
+
+9
+00:00:37,690 --> 00:00:42,350
+Et l'utilisateur pourra contacter le
+propriétaire par WhatsApp ou par appel.
+
+10
+00:00:43,110 --> 00:00:46,910
+Le deuxième module, c'est le site web.
+
+11
+00:00:47,510 --> 00:00:53,590
+Le site web permet au propriétaire de
+suivre l'avancée des biens qu'il a proposés.
+
+12
+00:00:53,810 --> 00:00:59,070
+Par exemple, dans la vue d'ensemble,
+on a 34 vues, 31 visiteurs, 3 contacts.
+
+13
+00:00:59,070 --> 00:01:03,950
+C'est-à-dire que sur 34 vues et 31
+visiteurs, 3 ont contacté le propriétaire :
+
+14
+00:01:03,950 --> 00:01:08,090
+un taux de conversion de 9,7 %.
+
+15
+00:01:08,090 --> 00:01:10,550
+Dans « Mes biens », nous
+avons les différents biens.
+
+16
+00:01:10,630 --> 00:01:16,210
+Studio à Yopougon Niangon Nord, appartement
+3 pièces à Cocody Angré 8e tranche.
+
+17
+00:01:16,770 --> 00:01:23,970
+Et le troisième module de Roofy,
+c'est le logiciel desktop,
+
+18
+00:01:23,970 --> 00:01:26,730
+qui permet au propriétaire
+de gérer ses biens.
+
+19
+00:01:26,730 --> 00:01:31,850
+C'est-à-dire les paiements reçus,
+les locataires, les rapports.
+
+20
+00:01:31,950 --> 00:01:35,870
+Il peut envoyer un message
+de relance à son locataire,
+
+21
+00:01:35,870 --> 00:01:38,510
+pour lui dire qu'il n'a
+pas encore payé ce mois-ci,
+
+22
+00:01:38,510 --> 00:01:45,770
+ou qu'il doit encore pour le mois passé.
+
+23
+00:01:46,790 --> 00:01:47,470
+Merci pour tout.
